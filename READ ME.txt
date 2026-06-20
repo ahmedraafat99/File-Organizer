@@ -1,0 +1,72 @@
+# Smart File Organizer
+
+A Python automation tool that automatically organizes files into folders based on their file extensions.
+
+## Features
+
+* Organizes Images (`.png`, `.jpg`, `.jpeg`, `.webp`)
+* Organizes PDF files (`.pdf`)
+* Organizes Microsoft files (`.csv`, `.docx`, `.xlsx`, `.pptx`)
+* Organizes Videos (`.mp4`, `.mkv`, `.avi`, `.mov`)
+* Organizes Audio files (`.mp3`, `.wav`, `.aac`)
+* Organizes Archives (`.zip`, `.rar`, `.7z`)
+* Organizes Code files (`.py`, `.sql`, `.ipynb`, `.html`, `.css`, `.js`)
+* Prevents overwriting existing files
+* Creates folders automatically if they do not exist
+
+## Project Structure
+
+Before:
+
+Downloads/
+├── image1.jpg
+├── report.pdf
+├── data.xlsx
+├── video.mp4
+└── script.py
+
+After:
+
+Downloads/
+├── images/
+├── pdf/
+├── microsoft/
+├── videos/
+├── audio/
+├── archives/
+└── code/
+
+## Requirements
+
+* Python 3.8+
+
+## Installation
+
+```bash
+git clone https://github.com/yourusername/smart-file-organizer.git
+cd smart-file-organizer
+```
+
+## Run
+
+```bash
+python organizer.py
+```
+
+## Technologies Used
+
+* Python
+* os
+* shutil
+
+## Future Improvements
+
+* GUI using Tkinter
+* Folder monitoring using Watchdog
+* Export activity logs
+* Convert to executable (.exe)
+
+## Author
+
+Ahmed Raafat
+Data Analyst | AI Engineer
